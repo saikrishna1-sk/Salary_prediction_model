@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Salary Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💼 Employee Salary Prediction</h1>
+        <p>Enter key details to predict exact salary.</p>
+
+        <div class="form-grid">
+            <input id="age" type="number" placeholder="Age">
+            <input id="education" type="text" placeholder="Education (e.g. Bachelors)">
+            <input id="occupation" type="text" placeholder="Occupation">
+            <input id="hours-per-week" type="number" placeholder="Hours per week">
+            <input id="gender" type="text" placeholder="Gender (Male/Female)">
+        </div>
+
+        <button onclick="predict()">Predict Salary</button>
+        <div id="result"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
